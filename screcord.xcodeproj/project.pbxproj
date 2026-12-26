@@ -1,0 +1,547 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		7ABB4FB730DFDBDF00A66194 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7ABB4FA130DFDBDE00A66194 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7ABB4FA830DFDBDE00A66194;
+			remoteInfo = screcord;
+		};
+		7ABB4FC130DFDBDF00A66194 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7ABB4FA130DFDBDE00A66194 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7ABB4FA830DFDBDE00A66194;
+			remoteInfo = screcord;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7ABB4FA930DFDBDE00A66194 /* screcord.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = screcord.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7ABB4FB630DFDBDF00A66194 /* screcordTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = screcordTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7ABB4FC030DFDBDF00A66194 /* screcordUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = screcordUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7ABB4FAB30DFDBDE00A66194 /* screcord */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = screcord;
+			sourceTree = "<group>";
+		};
+		B9BF1EB530DFDBDF00A66194 /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7ABB4FA630DFDBDE00A66194 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		7ABB4FB330DFDBDF00A66194 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		7ABB4FBD30DFDBDF00A66194 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7ABB4FA030DFDBDE00A66194 = {
+			isa = PBXGroup;
+			children = (
+				7ABB4FAB30DFDBDE00A66194 /* screcord */,
+				B9BF1EB530DFDBDF00A66194 /* Tests */,
+				7ABB4FAA30DFDBDE00A66194 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7ABB4FAA30DFDBDE00A66194 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7ABB4FA930DFDBDE00A66194 /* screcord.app */,
+				7ABB4FB630DFDBDF00A66194 /* screcordTests.xctest */,
+				7ABB4FC030DFDBDF00A66194 /* screcordUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7ABB4FA830DFDBDE00A66194 /* screcord */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7ABB4FC830DFDBDF00A66194 /* Build configuration list for PBXNativeTarget "screcord" */;
+			buildPhases = (
+				7ABB4FA530DFDBDE00A66194 /* Sources */,
+				7ABB4FA630DFDBDE00A66194 /* Frameworks */,
+				7ABB4FA730DFDBDE00A66194 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				7ABB4FAB30DFDBDE00A66194 /* screcord */,
+			);
+			name = screcord;
+			productName = screcord;
+			productReference = 7ABB4FA930DFDBDE00A66194 /* screcord.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7ABB4FB530DFDBDF00A66194 /* screcordTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7ABB4FCB30DFDBDF00A66194 /* Build configuration list for PBXNativeTarget "screcordTests" */;
+			buildPhases = (
+				7ABB4FB230DFDBDF00A66194 /* Sources */,
+				7ABB4FB330DFDBDF00A66194 /* Frameworks */,
+				7ABB4FB430DFDBDF00A66194 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7ABB4FB830DFDBDF00A66194 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B9BF1EB530DFDBDF00A66194 /* Tests */,
+			);
+			name = screcordTests;
+			productName = screcordTests;
+			productReference = 7ABB4FB630DFDBDF00A66194 /* screcordTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7ABB4FBF30DFDBDF00A66194 /* screcordUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7ABB4FCE30DFDBDF00A66194 /* Build configuration list for PBXNativeTarget "screcordUITests" */;
+			buildPhases = (
+				7ABB4FBC30DFDBDF00A66194 /* Sources */,
+				7ABB4FBD30DFDBDF00A66194 /* Frameworks */,
+				7ABB4FBE30DFDBDF00A66194 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7ABB4FC230DFDBDF00A66194 /* PBXTargetDependency */,
+			);
+			name = screcordUITests;
+			productName = screcordUITests;
+			productReference = 7ABB4FC030DFDBDF00A66194 /* screcordUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7ABB4FA130DFDBDE00A66194 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					7ABB4FA830DFDBDE00A66194 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					7ABB4FB530DFDBDF00A66194 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 7ABB4FA830DFDBDE00A66194;
+					};
+					7ABB4FBF30DFDBDF00A66194 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 7ABB4FA830DFDBDE00A66194;
+					};
+				};
+			};
+			buildConfigurationList = 7ABB4FA430DFDBDE00A66194 /* Build configuration list for PBXProject "screcord" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 7ABB4FA030DFDBDE00A66194;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7ABB4FAA30DFDBDE00A66194 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7ABB4FA830DFDBDE00A66194 /* screcord */,
+				7ABB4FB530DFDBDF00A66194 /* screcordTests */,
+				7ABB4FBF30DFDBDF00A66194 /* screcordUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7ABB4FA730DFDBDE00A66194 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		7ABB4FB430DFDBDF00A66194 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		7ABB4FBE30DFDBDF00A66194 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7ABB4FA530DFDBDE00A66194 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		7ABB4FB230DFDBDF00A66194 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		7ABB4FBC30DFDBDF00A66194 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7ABB4FB830DFDBDF00A66194 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7ABB4FA830DFDBDE00A66194 /* screcord */;
+			targetProxy = 7ABB4FB730DFDBDF00A66194 /* PBXContainerItemProxy */;
+		};
+		7ABB4FC230DFDBDF00A66194 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7ABB4FA830DFDBDE00A66194 /* screcord */;
+			targetProxy = 7ABB4FC130DFDBDF00A66194 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7ABB4FC630DFDBDF00A66194 /* Debug configuration for PBXProject "screcord" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Y8RH943F65;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7ABB4FC730DFDBDF00A66194 /* Release configuration for PBXProject "screcord" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Y8RH943F65;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		7ABB4FC930DFDBDF00A66194 /* Debug configuration for PBXNativeTarget "screcord" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y8RH943F65;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Save your screen recordings in Downloads.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Include your microphone in recordings when you turn it on.";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = site.yinmo.screcord;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7ABB4FCA30DFDBDF00A66194 /* Release configuration for PBXNativeTarget "screcord" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y8RH943F65;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Save your screen recordings in Downloads.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Include your microphone in recordings when you turn it on.";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = site.yinmo.screcord;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7ABB4FCC30DFDBDF00A66194 /* Debug configuration for PBXNativeTarget "screcordTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y8RH943F65;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = site.yinmo.screcordTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/screcord.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/screcord";
+			};
+			name = Debug;
+		};
+		7ABB4FCD30DFDBDF00A66194 /* Release configuration for PBXNativeTarget "screcordTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y8RH943F65;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = site.yinmo.screcordTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/screcord.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/screcord";
+			};
+			name = Release;
+		};
+		7ABB4FCF30DFDBDF00A66194 /* Debug configuration for PBXNativeTarget "screcordUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y8RH943F65;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = site.yinmo.screcordUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = screcord;
+			};
+			name = Debug;
+		};
+		7ABB4FD030DFDBDF00A66194 /* Release configuration for PBXNativeTarget "screcordUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y8RH943F65;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = site.yinmo.screcordUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = screcord;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7ABB4FA430DFDBDE00A66194 /* Build configuration list for PBXProject "screcord" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7ABB4FC630DFDBDF00A66194 /* Debug configuration for PBXProject "screcord" */,
+				7ABB4FC730DFDBDF00A66194 /* Release configuration for PBXProject "screcord" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		7ABB4FC830DFDBDF00A66194 /* Build configuration list for PBXNativeTarget "screcord" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7ABB4FC930DFDBDF00A66194 /* Debug configuration for PBXNativeTarget "screcord" */,
+				7ABB4FCA30DFDBDF00A66194 /* Release configuration for PBXNativeTarget "screcord" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		7ABB4FCB30DFDBDF00A66194 /* Build configuration list for PBXNativeTarget "screcordTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7ABB4FCC30DFDBDF00A66194 /* Debug configuration for PBXNativeTarget "screcordTests" */,
+				7ABB4FCD30DFDBDF00A66194 /* Release configuration for PBXNativeTarget "screcordTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		7ABB4FCE30DFDBDF00A66194 /* Build configuration list for PBXNativeTarget "screcordUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7ABB4FCF30DFDBDF00A66194 /* Debug configuration for PBXNativeTarget "screcordUITests" */,
+				7ABB4FD030DFDBDF00A66194 /* Release configuration for PBXNativeTarget "screcordUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7ABB4FA130DFDBDE00A66194 /* Project object */;
+	validationLevel = 1;
+}

@@ -1,0 +1,17 @@
+.DS_Store
+/build/
+/DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcarchive
+*.xcresult
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+
+# Local artwork drafts and exported icons
+/Artwork/*
+!/Artwork/Screcord.png
